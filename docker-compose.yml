@@ -1,13 +1,13 @@
 services:
-  jupyter-notebook:
+  ia4_python:
     image: skysheng7/ia4:3aff360
     volumes:
-      - .:/home/jovyan
+      - .:/workspace
+    stdin_open: true  # equivalent to -i
+    tty: true         # equivalent to -t
+    command: /bin/bash
     deploy:
       resources:
         limits:
           memory: 5G
     platform: linux/amd64
-    entrypoint: /bin/bash
-    stdin_open: true  # -i
-    tty: true         # -t

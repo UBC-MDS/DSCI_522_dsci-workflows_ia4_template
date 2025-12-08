@@ -1,21 +1,24 @@
-FROM quay.io/jupyter/minimal-notebook:afe30f0c9ad8
+# build on top of template of minimal notebook
+FROM continuumio/miniconda3:25.3.1-1
 
-COPY conda-linux-64.lock /tmp/conda-linux-64.lock
+# copy all conda environment dependencies
+COPY conda-lock.yml /tmp/conda-lock.yml
 
-# update conda and clean up
-RUN conda update --quiet --file /tmp/conda-linux-64.lock \
-    && conda clean --all -y -f \
-    && fix-permissions "${CONDA_DIR}" \
-    && fix-permissions "/home/${NB_USER}"
+# Install conda-lock and create environment from lock file
+RUN conda install -n base -c conda-forge conda-lock -y \
+    && conda-lock install --name ia4 /tmp/conda-lock.yml \
+    && conda clean --all -y -f
 
-# change to root user to install deepchecks and build-essential
-USER root
+# conda activate the environment
+RUN conda init bash \
+    && echo "conda activate ia4" >> ~/.bashrc
 
-RUN pip install deepchecks==0.18.1 \
-    && apt-get update \
+# install make file
+RUN apt-get update \
     && apt-get install -y build-essential \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
-# Switch back to jovyan user
-USER jovyan
+# install deepchecks
+RUN pip install deepchecks==0.18.1
+
