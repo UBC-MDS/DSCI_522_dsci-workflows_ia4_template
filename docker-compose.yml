@@ -1,6 +1,6 @@
 services:
   ia4:
-    image: skysheng7/ia4:8d8c706
+    image: skysheng7/ia4:62faa96
     volumes:
       - .:/workspace
     working_dir: /workspace  # Add this line
