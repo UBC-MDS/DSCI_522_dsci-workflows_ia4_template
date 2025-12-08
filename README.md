@@ -21,37 +21,59 @@ cd <folder_name>
 
 #### Option 1: Use `conda-lock.yml`
 
-Run the following commands to create the conda environment:
+2.1.1 Run the following commands to create the conda environment:
 
 ```
 conda-lock install --name ia4 conda-lock.yml
 ```
 
-#### Option 2: Use `environment.yml`
-
-Create a conda environment using `environment.yml`
-
-```bash
-conda env create -n ia4 -f environment.yml
-```
-
-#### Option 3: Use `docker-compose.yml`
-
-
-
-### 3. Activate environment and run analysis
-
-1. Activate the conda environment:
+2.1.2 Activate the conda environment:
 
 ```
 conda activate ia4
 ```
 
-2. Run the analysis:
+2.1.3 Run the analysis:
 
 ```
 bash runall.sh
 ```
+
+#### Option 2: Use `environment.yml`
+
+2.2.1 Create a conda environment using `environment.yml`
+
+```bash
+conda env create -n ia4 -f environment.yml
+```
+
+2.2.2 Activate the conda environment:
+
+```
+conda activate ia4
+```
+
+2.2.3 Run the analysis:
+
+```
+bash runall.sh
+```
+
+#### Option 3: Use `docker-compose.yml`
+
+2.3.1. Pull and launch the docker container, this will direct you to the terminal of the container, no GUI
+
+```bash
+docker compose run --rm ia4
+```
+
+2.3.3 You will land directly in the terminal of the container. Run the analysis:
+
+```
+bash runall.sh
+```
+
+2.3.4 After you are done, type `exit` to leave docker container.
 
 ---
 

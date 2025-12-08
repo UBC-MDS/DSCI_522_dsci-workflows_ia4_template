@@ -1,5 +1,5 @@
 services:
-  ia4_python:
+  ia4:
     image: skysheng7/ia4:3aff360
     volumes:
       - .:/workspace
