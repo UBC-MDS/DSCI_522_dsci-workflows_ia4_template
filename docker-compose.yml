@@ -1,6 +1,6 @@
 services:
   ia4_python:
-    image: skysheng7/ia4:3aff360
+    image: skysheng7/ia4:8d8c706
     volumes:
       - .:/workspace
     stdin_open: true  # equivalent to -i
