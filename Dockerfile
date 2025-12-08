@@ -16,6 +16,7 @@ RUN conda init bash \
 # install make file
 RUN apt-get update \
     && apt-get install -y build-essential \
+    && apt-get install -y nano \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
