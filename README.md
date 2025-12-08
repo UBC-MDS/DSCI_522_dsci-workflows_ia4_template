@@ -19,7 +19,8 @@ cd <folder_name>
 
 ### 2. Recreate the computational environment
 
-#### Option 1: Use `conda-lock.yml`
+<details>
+<summary><b>Option 1: Use `conda-lock.yml`</b></summary>
 
 2.1.1 Run the following commands to create the conda environment:
 
@@ -39,7 +40,10 @@ conda activate ia4
 bash runall.sh
 ```
 
-#### Option 2: Use `environment.yml`
+</details>
+
+<details>
+<summary><b>Option 2: Use `environment.yml`</b></summary>
 
 2.2.1 Create a conda environment using `environment.yml`
 
@@ -59,7 +63,10 @@ conda activate ia4
 bash runall.sh
 ```
 
-#### Option 3: Use `docker-compose.yml`
+</details>
+
+<details>
+<summary><b>Option 3: Use `docker-compose.yml`</b></summary>
 
 2.3.1. Pull and launch the docker container, this will direct you to the terminal of the container, no GUI
 
@@ -74,6 +81,8 @@ bash runall.sh
 ```
 
 2.3.4 After you are done, type `exit` to leave docker container.
+
+</details>
 
 ---
 
