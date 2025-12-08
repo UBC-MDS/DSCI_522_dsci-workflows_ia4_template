@@ -19,6 +19,4 @@ RUN apt-get update \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
-# install deepchecks
-RUN pip install deepchecks==0.18.1
 
