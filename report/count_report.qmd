@@ -19,4 +19,4 @@ format: html
 
 #### My First Summer in the Sierra:
 
-![The most frequent words in the book *My First Summer in the Sierra*.](../results/figure/last.png)
+![The most frequent words in the book *My First Summer in the Sierra*.](../results/figure/sierra.png)

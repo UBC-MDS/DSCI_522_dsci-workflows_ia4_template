@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 def main(input_file, output_file):
     '''Generates a barchart of wordcounts for the 10 most frequent words'''
     data = pd.read_csv(input_file, sep = ' ', header = None, encoding='latin-1')
-    data.rename(columns = {0:'word', 1:'count', 2:'frequency'}, inplace = True)
+    data = data.rename(columns = {0:'word', 1:'count', 2:'frequency'})
     data.sort_values(by = 'count')
     word_count_plot = data.iloc[:10,:2].plot.bar(x = 'word', y = 'count',
                                              color = 'blue',

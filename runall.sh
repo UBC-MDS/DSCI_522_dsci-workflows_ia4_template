@@ -1,13 +1,13 @@
-# run_all.sh
+# runall.sh
 # Tiffany Timbers, Nov 2018
 
 # This driver script completes the textual analysis of
-# 3 novels and creates figures on the 10 most frequently
-# occuring words from each of the 3 novels. This script
+# 4 novels and creates figures on the 10 most frequently
+# occurring words from each of the 4 novels. This script
 # takes no arguments.
 
 # example usage:
-# bash run_all.sh
+# bash runall.sh
 
 # count the words
 python scripts/wordcount.py --input_file=data/isles.txt --output_file=results/isles.dat
