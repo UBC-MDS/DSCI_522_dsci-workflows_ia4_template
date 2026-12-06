@@ -5,7 +5,7 @@ services:
   # the service name: `docker compose run --rm ia4` uses it
   ia4:
     # the workflow in .github/workflows updates this tag when the image changes
-    image: skysheng7/dsci_522_dsci-workflows_ia4_template:sha-0000000
+    image: skysheng7/dsci_522_dsci-workflows_ia4_template:sha-606a044
     volumes:
       # your repository folder, at /workspace in the container
       - .:/workspace
